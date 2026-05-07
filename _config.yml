@@ -1,0 +1,7 @@
+# CMD Studio — GitHub Pages configuration
+title: CMD Studio
+description: Agence web premium Île-de-France
+url: https://cmdstudio.fr
+exclude:
+  - README.md
+  - "*.zip"
